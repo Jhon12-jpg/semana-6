@@ -1,0 +1,9 @@
+Cuando se envía una petición POST a la ruta http://localhost:3000/registro con un JSON que contiene nombre y mensaje, el servidor responde devolviendo esos mismos datos en formato JSON.
+
+La respuesta confirma que los datos fueron recibidos correctamente mostrando:
+
+- estado: "Datos recibidos"
+- nombre: el nombre enviado
+- mensaje: el mensaje enviado
+
+Esto demuestra que el servidor está usando correctamente req.body para leer los datos enviados por el cliente.

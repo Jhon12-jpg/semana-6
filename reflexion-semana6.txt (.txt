@@ -1,0 +1,5 @@
+Es importante que las plataformas tecnológicas puedan recibir información de los ciudadanos de forma organizada porque permite entender mejor las necesidades de la comunidad. Cuando los datos se envían en formato estructurado como JSON, es más fácil procesarlos y analizarlos. Esto ayuda a tomar decisiones más rápidas y efectivas.
+
+Además, permite llevar un registro claro de los reportes, como problemas de seguridad o servicios públicos. También facilita la comunicación entre ciudadanos y entidades responsables. Si la información está desordenada, puede perderse o no ser atendida correctamente.
+
+Por eso, usar herramientas como Express y req.body ayuda a construir sistemas más útiles, organizados y confiables para la comunidad.

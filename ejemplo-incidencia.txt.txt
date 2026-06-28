@@ -1,0 +1,4 @@
+{
+  "tipo": "Seguridad",
+  "descripcion": "Los vecinos reportan falta de iluminación en la calle principal durante la noche."
+}
